@@ -7,8 +7,8 @@ MicroDrive-B is a small Express and TypeScript REST API with Neon PostgreSQL per
 - Node.js 24+
 - Express 5
 - TypeScript 7
-- Zod 4 for request validation
-- bcryptjs for password hashing
+- Zod 4 
+- bcryptjs 
 - Neon serverless PostgreSQL
 - CORS
 - dotenv
@@ -29,7 +29,7 @@ aliases/interfaces.ts     Shared User type
 - Node.js 24 or newer
 - npm
 - A Neon PostgreSQL database
-- A `users` table that supports the signup query
+
 
 
 ## Install and run
@@ -51,23 +51,9 @@ GET /
 
 Response: plain-text welcome message.
 
-### Signup
 
-```http
-POST /api/user/signup
-Content-Type: application/json
-```
 
-Request body:
 
-```json
-{
-  "firstName": "Joseph",
-  "lastName": "Example",
-  "email": "joseph@example.com",
-  "password": "secure-password"
-}
-```
 
 Validation rules:
 
